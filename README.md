@@ -34,6 +34,8 @@ I'm a developer from **South Korea** who likes building things that sit close to
   <a href="https://github.com/Jihoo125/m3e-linux">
     <img src="assets/m3e-desktop.png" alt="Materialized Linux desktop" width="100%">
   </a>
+  <br>
+  <img src="assets/Screenshot_20261219_105353_Alpha.png" alt="Materialized Linux alpha screenshot" width="100%">
 </p>
 
 <h3 align="center">Materialized Linux</h3>
