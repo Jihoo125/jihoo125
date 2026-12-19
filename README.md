@@ -73,6 +73,32 @@ A functional Android home launcher inspired by the classic **Linux XFCE 4 deskto
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/Jihoo125/skydive">
+    <img src="assets/skydive-logo.svg" alt="Open Skydive logo" width="140">
+  </a>
+</p>
+
+<h3 align="center">Open Skydive</h3>
+
+<p align="center">
+  <a href="https://github.com/Jihoo125/skydive"><img alt="Source: skydive" src="https://img.shields.io/badge/Source-skydive-181717?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Jihoo125/skydive/releases"><img alt="Release: v0.1.0" src="https://img.shields.io/badge/Release-v0.1.0-2563EB?style=flat-square&logo=github&logoColor=white"></a>
+  <img alt="Platform: Windows 10/11 x64" src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
+</p>
+
+An independent, **open-source AI desktop agent** for **Windows 10/11**, built with **Tauri 2**. It sees your screen through Windows UI Automation and native OCR, controls mouse and keyboard from natural-language text or voice, works with **any OpenAI-compatible or local AI endpoint**, and puts consequential actions behind **safety approvals**.
+
+**Stack:** `Rust` · `Tauri 2` · `React` · `TypeScript` · `Windows UI Automation`
+
+</td>
+<td width="50%" valign="top">
+&nbsp;
+</td>
+</tr>
 </table>
 
 ## 🌐 Live on the web
