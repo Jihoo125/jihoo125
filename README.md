@@ -86,11 +86,11 @@ A functional Android home launcher inspired by the classic **Linux XFCE 4 deskto
 
 <p align="center">
   <a href="https://github.com/Jihoo125/skydive"><img alt="Source: skydive" src="https://img.shields.io/badge/Source-skydive-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Jihoo125/skydive/releases"><img alt="Release: v0.1.0" src="https://img.shields.io/badge/Release-v0.1.0-2563EB?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Jihoo125/skydive/releases"><img alt="Release: v0.2.0" src="https://img.shields.io/badge/Release-v0.2.0-2563EB?style=flat-square&logo=github&logoColor=white"></a>
   <img alt="Platform: Windows 10/11 x64" src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
 </p>
 
-An independent, **open-source AI desktop agent** for **Windows 10/11**, built with **Tauri 2**. It sees your screen through Windows UI Automation and native OCR, controls mouse and keyboard from natural-language text or voice, works with **any OpenAI-compatible or local AI endpoint**, and puts consequential actions behind **safety approvals**.
+An independent, **open-source AI desktop agent** for **Windows 10/11**, built with **Tauri 2**. It sees your screen through Windows UI Automation and native OCR, controls mouse and keyboard from natural-language text or voice, and connects to **OpenAI-compatible, Anthropic Claude, Google Gemini, or local AI endpoints** — with **one-click local model scanning**, an encrypted **Credential Vault**, **Saved Workflows**, a **System Tray + Mini Command Bar**, and **safety approvals** for consequential actions.
 
 **Stack:** `Rust` · `Tauri 2` · `React` · `TypeScript` · `Windows UI Automation`
 
