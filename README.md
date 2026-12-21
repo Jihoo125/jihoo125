@@ -86,7 +86,7 @@ A functional Android home launcher inspired by the classic **Linux XFCE 4 deskto
 
 <p align="center">
   <a href="https://github.com/Jihoo125/skydive"><img alt="Source: skydive" src="https://img.shields.io/badge/Source-skydive-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Jihoo125/skydive/releases"><img alt="Release: v0.2.0" src="https://img.shields.io/badge/Release-v0.2.0-2563EB?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Jihoo125/skydive/releases"><img alt="Release: v0.4.0" src="https://img.shields.io/badge/Release-v0.4.0-2563EB?style=flat-square&logo=github&logoColor=white"></a>
   <img alt="Platform: Windows 10/11 x64" src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
 </p>
 
